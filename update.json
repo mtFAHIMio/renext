@@ -1,0 +1,12 @@
+{
+    "version_code": 5,
+    "version_name": "1.2.0",
+    "size": "3.23 MB",
+    "download_url": "https://github.com/mtFAHIMio/renext/releases/latest/download/Renext.apk",
+    "site_download_url": "https://mtFAHIMio.github.io/renext/#download",
+    "action": "open_site",
+    "action_description": "open_site: open the site_download_url to the browser; download: directly download with in-app downloader (app default action: download)",
+    "changelog": "• Added a Settings screen to the drawer: theme, language, update/donation toggles and cache clearing\n• Added support for LANDSCAPE and FOLDABLE phones\n• Added a Symbol Board: 17 categories with 5,400+ symbols, A–Z styled alphabet lists\n• Added an Art Text tool: draws your text in 20 block-art fonts, with copy and share\n• Added some new fonts\n• Removed many unnecessary code\n• Fixed 30+ minor bugs\n• Improved overall performance\n• Converted the whole app from Java to Kotlin",
+    "force_update": false,
+    "release_date": "2026-12-19"
+}
